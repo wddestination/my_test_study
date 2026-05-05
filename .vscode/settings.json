@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "stdio.h": "c",
+        "stdlib.h": "c",
+        "链表创建测试.C": "cpp"
+    },
+    "C_Cpp.errorSquiggles": "enabled"
+}

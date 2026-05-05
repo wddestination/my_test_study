@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>老鼠走迷宫 — 可调节</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <h1>老鼠走迷宫（拖动两根轴线 / 滑动器设置）</h1>
+        <div class="controls">
+            <label>迷宫规模 (格子数): <span id="sizeVal">25</span></label>
+            <input id="sizeSlider" type="range" min="5" max="60" value="25" />
+            <label>复杂度 (额外通路百分比): <span id="complexVal">20</span>%</label>
+            <input id="complexSlider" type="range" min="0" max="100" value="20" />
+            <div class="buttons">
+                <button id="genBtn">生成迷宫</button>
+                <button id="solveBtn">让老鼠走（寻路）</button>
+                <button id="animateBtn">播放老鼠动画</button>
+                <button id="clearBtn">清空并重置</button>
+            </div>
+        </div>
+
+        <div class="canvasWrap">
+            <canvas id="mazeCanvas" width="700" height="700"></canvas>
+        </div>
+
+        <p class="hint">使用上面的滑动条调整迷宫大小与复杂度，然后点击“生成迷宫”。“让老鼠走”会找到路径，"播放老鼠动画" 会沿路径移动一个小圆点作为老鼠。</p>
+        <p class="note">技术栈：HTML + CSS + JavaScript（Canvas）。可以用浏览器直接打开或使用静态服务器。</p>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
